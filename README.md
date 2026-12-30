@@ -1,7 +1,7 @@
-<h1 align="center">Pavan Kalyan</h1>
+<p align="center"><img src="cards/hero.svg" width="100%" alt="Pavan Kalyan — Senior Software Engineer, Backend. Reliable pipelines, observable services, measurable engineering." /></p>
 
 <p align="center">
-  <strong>Senior Software Engineer | Data Platforms, Measurement & Segmentation</strong><br />
+  <strong>Senior Software Engineer - Backend | Data-Intensive Systems</strong><br />
   Python • SQL • Distributed Processing • Airflow • Cloud-Native Systems
 </p>
 
@@ -20,6 +20,18 @@
   <img src="https://img.shields.io/badge/Kubernetes-Cloud%20Platform-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
   <img src="https://img.shields.io/badge/OpenTelemetry-Observability-000000?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
 </p>
+
+---
+
+## Explore My Work
+
+<a href="https://pavankalyan-1718.github.io/Portfolio/"><img src="cards/work.svg" width="32%" alt="Engineering portfolio: experience, architecture and delivery case studies" /></a>
+<a href="https://github.com/PavanKalyan-1718/airflow-data-quality-dags"><img src="cards/pipelines.svg" width="32%" alt="Pipeline engineering: Airflow data-quality DAGs and automated tests" /></a>
+<a href="https://github.com/PavanKalyan-1718/stream-codec-lab"><img src="cards/performance.svg" width="32%" alt="Performance experiments: reproducible compression benchmarks and correctness checks" /></a>
+
+- **Delivered work:** [Experience and system-design case studies](https://pavankalyan-1718.github.io/Portfolio/case-studies.html).
+- **Systems focus:** [Accelerated systems portfolio](https://pavankalyan-1718.github.io/accelerated-systems-portfolio/).
+- **Public experiments:** [CUDA reduction](https://github.com/PavanKalyan-1718/cuda-reduction-lab), [trace analysis](https://github.com/PavanKalyan-1718/llm-inference-trace-analyzer), and [columnar ETL](https://github.com/PavanKalyan-1718/columnar-etl-bench). These are independent learning and benchmark projects, separate from employer work. CUDA execution requires a compatible GPU and toolkit; GPU results are not claimed here.
 
 ---
 
