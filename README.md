@@ -86,6 +86,20 @@ Designed a columnar analytics platform on GCP BigQuery inspired by MergeTree-sty
 
 ## Featured Repositories
 
+### Projects
+
+[Visual case studies and architecture diagrams](https://pavankalyan-1718.github.io/Portfolio/engineering-lab.html)
+
+These are tested local cores, not employer deployments or finished production platforms.
+
+| Project | Implemented evidence | Boundary |
+| --- | --- | --- |
+| [AgentEval](https://github.com/PavanKalyan-1718/AgentEval) | Typed booking policies, approvals, idempotency; 100 synthetic scenarios | Deterministic mock, not live LLM success |
+| [DevPortal](https://github.com/PavanKalyan-1718/DevPortal) | Service scaffolding, generated tests, HTTP health demo, deployment recipe | No cluster deployment claim |
+| [TinyJAX](https://github.com/PavanKalyan-1718/TinyJAX) | Scalar reverse-mode autodiff; 101 numerical checks | No JIT or GPU backend |
+| [StreamLake](https://github.com/PavanKalyan-1718/StreamLake) | Validation, dead letters, replay-safe SQLite ingestion and SQL metrics | Local synthetic data, not Kafka/Spark |
+| [ShipFast](https://github.com/PavanKalyan-1718/ShipFast) | Transactional inventory, idempotent orders, durable outbox, concurrency test | No real payment or deployed microservices |
+
 ### [Portfolio](https://github.com/PavanKalyan-1718/Portfolio)
 A recruiter-facing engineering portfolio that connects my platform focus, quantified outcomes, experience, and open-source work in one responsive site.
 
